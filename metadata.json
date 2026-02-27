@@ -1,0 +1,16 @@
+{
+    "title": "Maths: Summation Notation",
+    "slug": "maths-summation-notation",
+    "description": "Introduces summation notation for sums, including the index variable, bounds, and how to read compact summation expressions.",
+    "authors": [
+        "chris-cooling"
+    ],
+    "tags": [
+        "maths"
+    ],
+    "duration": 3,
+    "prerequisites": [],
+    "related": [
+        "exercise-python-sum-of-squares-range"
+    ]
+}
